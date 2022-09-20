@@ -2,7 +2,7 @@
 
 🗺 Vind je weg door deze wiki
 
-* [🔎 Analyseren](https://github.com/boudewijnbout/your-tribe-for-life-profile-card/wiki/Analyseren)
+* [🔎 Analyseren](https://github.com/boudewijnbout/your-tribe-for-life-profile-card/wiki/%F0%9F%94%8E-Analyseren)
 * [✏️ Ontwerpen](https://github.com/boudewijnbout/your-tribe-for-life-profile-card/wiki/%E2%9C%8F%EF%B8%8F-Ontwerpen)
 * [🔧 Bouwen](https://github.com/boudewijnbout/connect-your-tribe-fdnd-visitekaartje/wiki/%F0%9F%94%A7-Bouwen)
 * [📤 Integreren](https://github.com/boudewijnbout/connect-your-tribe-fdnd-visitekaartje/wiki/%F0%9F%93%A4-Integreren)
