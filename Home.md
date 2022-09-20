@@ -8,7 +8,7 @@
 * [📤 Integreren](https://github.com/boudewijnbout/connect-your-tribe-fdnd-visitekaartje/wiki/%F0%9F%93%A4-Integreren)
 * [🔬 Testen](https://github.com/boudewijnbout/connect-your-tribe-fdnd-visitekaartje/wiki/%F0%9F%94%AC-Testen)
 
-🗺 Vind je weg door onze applicatie
+🗺 Vind je weg door deze applicatie
 
 * [🖥 Code](https://github.com/boudewijnbout/your-tribe-for-life-profile-card)
 * [⚠️ Issues](https://github.com/boudewijnbout/your-tribe-for-life-profile-card/issues)
