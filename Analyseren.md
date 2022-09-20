@@ -1,0 +1,9 @@
+## 📚 Opdracht
+
+In de eerste week van deze sprint ging ik werken aan een nieuwe versie van mijn visitekaartje. Ditmaal moest ik mijn visitekaartje bouwen in een framework genaamd: `SvelteKit` en moest een gedeelte van de data van mijn visitekaartje afkomstig zijn vanuit `Prismic.IO`.
+
+## 🔎 Analyse
+
+Ik heb bij deze opdracht gebruik gemaakt van de dev lifecycle, hierdoor ben ik begonnen met het analyseren van de opdracht. Zo ben ik begonnen met het bedenken van ideeën en maken van schetsen.
+
+Ik vond het deze sprint niet heel moeilijk om met een idee voor mijn visitekaartje te komen, maar ik was uiteindelijk niet blij met het eindresultaat van mijn idee. Het leek mij leuk om deze keer een visitekaartje te maken met een 3D animatie, of gewoon een kaartje maken dat er mooi uitziet. Uiteindelijk heb ik twee versies van mijn visitekaartje gemaakt deze sprint, hierover in de bouwfase meer.
