@@ -10,4 +10,8 @@ Ik vond het deze sprint niet heel moeilijk om met een idee voor mijn visitekaart
 
 ## 1️⃣ Iteratie 1
 
-Ik begon aan iteratie 1 door te bekijken wat en hoe ik mijn visitekaartje wilde gaan maken. Ik bekeek op het web wat andere ontwikkelaars voor digitale visitekaartjes maakten en probeerde hier een beetje inspiratie uit te halen.
+Ik begon aan iteratie 1 door te bekijken wat en hoe ik mijn visitekaartje wilde gaan maken. Ik bekeek op het web wat andere ontwikkelaars voor digitale visitekaartjes maakten en probeerde hier een beetje inspiratie uit te halen. Toen kwam al snel het idee dat ik iets wilde doen met een 3D transform in CSS.
+
+## 2️⃣ Iteratie 2
+
+Ik begon aan iteratie 2 door te bedenken wat ik bij deze versie van mijn visitekaartje anders wilde doen dan bij mijn visitekaartje van versie 1. Ditmaal wilde ik in plaats van een kaartje een hele pagina gebruiken en die opdelen in verschillende blokjes die allemaal een aparte `grid-area` hanteren. Verder wou ik meer gebruik maken van afbeeldingen en icoontjes en andere kleuren.
