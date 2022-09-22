@@ -25,3 +25,7 @@ Na de analyse fase ben ik verder gegaan met het ontwerpen van mijn visitekaartje
 ![68740c6e-12c1-417a-a0ee-bb7c13ffda94](https://user-images.githubusercontent.com/45170095/191824259-3fa1fac8-1bc8-4efa-bd21-08a0f1e86942.jpg)
 
 ### 💻 Digitaal
+
+<img width="1000" alt="Schermafbeelding 2022-09-22 om 20 32 17" src="https://user-images.githubusercontent.com/45170095/191824938-0ade5c05-a3f2-4f31-a6c4-a3794729c023.png">
+
+<img width="1000" alt="Schermafbeelding 2022-09-22 om 20 32 42" src="https://user-images.githubusercontent.com/45170095/191824947-dc0cb5a6-814f-4456-9345-ba253e82b3aa.png">
