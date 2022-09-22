@@ -4,4 +4,12 @@ Na de analyse fase ben ik verder gegaan met het ontwerpen van mijn visitekaartje
 
 ### 📄 Papier
 
+
+
+### 💻 Digitaal
+
+## 1️⃣ Schetsen Iteratie 2
+
+### 📄 Papier
+
 ### 💻 Digitaal
