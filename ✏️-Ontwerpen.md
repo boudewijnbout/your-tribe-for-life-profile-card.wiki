@@ -1,5 +1,9 @@
 Na de analyse fase ben ik verder gegaan met het ontwerpen van mijn visitekaartje.
 
+## 📀 Data model
+
+![IMG_0358](https://user-images.githubusercontent.com/45170095/192149997-fadb5f1c-0375-4014-83ca-0c7a2fb629fd.jpg)
+
 ## 1️⃣ Schetsen Iteratie 1
 
 ### 📄 Papier
